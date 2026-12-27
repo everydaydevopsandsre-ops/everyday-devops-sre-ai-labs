@@ -1,4 +1,5 @@
-FROM node:latest
+FROM node:20-alpine
 WORKDIR /app
 COPY . .
+USER node
 CMD ["node", "index.js"]
